@@ -1,0 +1,902 @@
+[
+  {
+    "date": "2026-12-19",
+    "platform": "douyin",
+    "updatedAt": "2026-12-19T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "0",
+        "title": "冬日里的第一场雪",
+        "value": "912.6万",
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "1",
+        "title": "在家复刻圣诞热红酒",
+        "value": "784.2万",
+        "rank": 2,
+        "change": 2
+      },
+      {
+        "id": "2",
+        "title": "打工人年末精神状态",
+        "value": "659.8万",
+        "rank": 3,
+        "change": -2
+      },
+      {
+        "id": "3",
+        "title": "当北方人第一次见到海",
+        "value": "532.1万",
+        "rank": 4,
+        "change": -1
+      },
+      {
+        "id": "4",
+        "title": "年末相册里的快乐碎片",
+        "value": "421.5万",
+        "rank": 5,
+        "change": 0
+      },
+      {
+        "id": "5",
+        "title": "原来羽绒服还可以这样穿",
+        "value": "376.8万",
+        "rank": 6,
+        "change": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "platform": "google",
+    "updatedAt": "2026-12-19T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "0",
+        "title": "Winter solstice 2026",
+        "value": "200万+",
+        "rank": 1,
+        "change": 0
+      },
+      {
+        "id": "1",
+        "title": "The Geminid meteor shower",
+        "value": "100万+",
+        "rank": 2,
+        "change": 1
+      },
+      {
+        "id": "2",
+        "title": "Holiday markets near me",
+        "value": "50万+",
+        "rank": 3,
+        "change": 2
+      },
+      {
+        "id": "3",
+        "title": "Best movies of 2026",
+        "value": "20万+",
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "4",
+        "title": "Winter travel ideas",
+        "value": "10万+",
+        "rank": 5,
+        "change": 1
+      },
+      {
+        "id": "5",
+        "title": "Hot chocolate recipes",
+        "value": "5万+",
+        "rank": 6,
+        "change": -2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "platform": "tiktok",
+    "updatedAt": "2026-12-19T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "0",
+        "title": "#WinterReset",
+        "value": "1280万",
+        "rank": 1,
+        "change": 4
+      },
+      {
+        "id": "1",
+        "title": "#DecemberDiaries",
+        "value": "860万",
+        "rank": 2,
+        "change": 1
+      },
+      {
+        "id": "2",
+        "title": "#CozySeason",
+        "value": "643万",
+        "rank": 3,
+        "change": -1
+      },
+      {
+        "id": "3",
+        "title": "#YearInReview",
+        "value": "520万",
+        "rank": 4,
+        "change": 0
+      },
+      {
+        "id": "4",
+        "title": "#HolidayBaking",
+        "value": "415万",
+        "rank": 5,
+        "change": -4
+      },
+      {
+        "id": "5",
+        "title": "#SnowDayVlog",
+        "value": "300万",
+        "rank": 6,
+        "change": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "platform": "xiaohongshu",
+    "updatedAt": "2026-12-19T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "0",
+        "title": "不费力的冬天通勤穿搭",
+        "value": "186.4万",
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "1",
+        "title": "周末去看一场日落",
+        "value": "152.8万",
+        "rank": 2,
+        "change": -1
+      },
+      {
+        "id": "2",
+        "title": "下班后的一人食日记",
+        "value": "118.3万",
+        "rank": 3,
+        "change": 0
+      },
+      {
+        "id": "3",
+        "title": "年底断舍离挑战",
+        "value": "96.5万",
+        "rank": 4,
+        "change": 2
+      },
+      {
+        "id": "4",
+        "title": "小户型也能拥有节日氛围",
+        "value": "84.1万",
+        "rank": 5,
+        "change": 0
+      },
+      {
+        "id": "5",
+        "title": "居家拍出冬日胶片感",
+        "value": "60.2万",
+        "rank": 6,
+        "change": -2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "platform": "weibo",
+    "updatedAt": "2026-12-19T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "0",
+        "title": "多地迎来今冬初雪",
+        "value": "423.9万",
+        "rank": 1,
+        "change": 4
+      },
+      {
+        "id": "1",
+        "title": "年末电影片单",
+        "value": "308.6万",
+        "rank": 2,
+        "change": 0
+      },
+      {
+        "id": "2",
+        "title": "这个周末适合去哪里",
+        "value": "252.7万",
+        "rank": 3,
+        "change": 0
+      },
+      {
+        "id": "3",
+        "title": "年度关键词投票",
+        "value": "199.4万",
+        "rank": 4,
+        "change": -3
+      },
+      {
+        "id": "4",
+        "title": "打卡冬日里的花市",
+        "value": "152.6万",
+        "rank": 5,
+        "change": -1
+      },
+      {
+        "id": "5",
+        "title": "跨年倒数两周",
+        "value": "106.8万",
+        "rank": 6,
+        "change": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "platform": "reels",
+    "updatedAt": "2026-12-19T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "0",
+        "title": "December photo dump",
+        "value": "960万",
+        "rank": 1,
+        "change": 2
+      },
+      {
+        "id": "1",
+        "title": "Christmas market POV",
+        "value": "682万",
+        "rank": 2,
+        "change": -1
+      },
+      {
+        "id": "2",
+        "title": "Slow mornings aesthetic",
+        "value": "518万",
+        "rank": 3,
+        "change": 2
+      },
+      {
+        "id": "3",
+        "title": "2026 recap transition",
+        "value": "436万",
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "4",
+        "title": "Snowy street walks",
+        "value": "380万",
+        "rank": 5,
+        "change": 1
+      },
+      {
+        "id": "5",
+        "title": "Cozy apartment tour",
+        "value": "295万",
+        "rank": 6,
+        "change": -2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "platform": "douyin",
+    "updatedAt": "2026-12-18T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "2",
+        "title": "打工人年末精神状态",
+        "value": "580.6万",
+        "rank": 1,
+        "change": 4
+      },
+      {
+        "id": "0",
+        "title": "冬日里的第一场雪",
+        "value": "803.1万",
+        "rank": 2,
+        "change": 1
+      },
+      {
+        "id": "3",
+        "title": "当北方人第一次见到海",
+        "value": "468.2万",
+        "rank": 3,
+        "change": -2
+      },
+      {
+        "id": "1",
+        "title": "在家复刻圣诞热红酒",
+        "value": "690.1万",
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "4",
+        "title": "年末相册里的快乐碎片",
+        "value": "370.9万",
+        "rank": 5,
+        "change": 1
+      },
+      {
+        "id": "5",
+        "title": "原来羽绒服还可以这样穿",
+        "value": "331.6万",
+        "rank": 6,
+        "change": -2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "platform": "google",
+    "updatedAt": "2026-12-18T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "0",
+        "title": "Winter solstice 2026",
+        "value": "176万+",
+        "rank": 1,
+        "change": 2
+      },
+      {
+        "id": "3",
+        "title": "Best movies of 2026",
+        "value": "18万+",
+        "rank": 2,
+        "change": -1
+      },
+      {
+        "id": "1",
+        "title": "The Geminid meteor shower",
+        "value": "88万+",
+        "rank": 3,
+        "change": -1
+      },
+      {
+        "id": "5",
+        "title": "Hot chocolate recipes",
+        "value": "4万+",
+        "rank": 4,
+        "change": 0
+      },
+      {
+        "id": "2",
+        "title": "Holiday markets near me",
+        "value": "44万+",
+        "rank": 5,
+        "change": 0
+      },
+      {
+        "id": "4",
+        "title": "Winter travel ideas",
+        "value": "9万+",
+        "rank": 6,
+        "change": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "platform": "tiktok",
+    "updatedAt": "2026-12-18T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "4",
+        "title": "#HolidayBaking",
+        "value": "365万",
+        "rank": 1,
+        "change": 5
+      },
+      {
+        "id": "2",
+        "title": "#CozySeason",
+        "value": "566万",
+        "rank": 2,
+        "change": 3
+      },
+      {
+        "id": "1",
+        "title": "#DecemberDiaries",
+        "value": "757万",
+        "rank": 3,
+        "change": -1
+      },
+      {
+        "id": "3",
+        "title": "#YearInReview",
+        "value": "458万",
+        "rank": 4,
+        "change": -3
+      },
+      {
+        "id": "0",
+        "title": "#WinterReset",
+        "value": "1126万",
+        "rank": 5,
+        "change": -2
+      },
+      {
+        "id": "5",
+        "title": "#SnowDayVlog",
+        "value": "264万",
+        "rank": 6,
+        "change": -2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "platform": "xiaohongshu",
+    "updatedAt": "2026-12-18T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "1",
+        "title": "周末去看一场日落",
+        "value": "134.5万",
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "0",
+        "title": "不费力的冬天通勤穿搭",
+        "value": "164.0万",
+        "rank": 2,
+        "change": 1
+      },
+      {
+        "id": "2",
+        "title": "下班后的一人食日记",
+        "value": "104.1万",
+        "rank": 3,
+        "change": 2
+      },
+      {
+        "id": "5",
+        "title": "居家拍出冬日胶片感",
+        "value": "53.0万",
+        "rank": 4,
+        "change": 0
+      },
+      {
+        "id": "4",
+        "title": "小户型也能拥有节日氛围",
+        "value": "74.0万",
+        "rank": 5,
+        "change": 1
+      },
+      {
+        "id": "3",
+        "title": "年底断舍离挑战",
+        "value": "84.9万",
+        "rank": 6,
+        "change": -5
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "platform": "weibo",
+    "updatedAt": "2026-12-18T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "3",
+        "title": "年度关键词投票",
+        "value": "175.5万",
+        "rank": 1,
+        "change": 0
+      },
+      {
+        "id": "1",
+        "title": "年末电影片单",
+        "value": "271.6万",
+        "rank": 2,
+        "change": 0
+      },
+      {
+        "id": "2",
+        "title": "这个周末适合去哪里",
+        "value": "222.4万",
+        "rank": 3,
+        "change": 2
+      },
+      {
+        "id": "4",
+        "title": "打卡冬日里的花市",
+        "value": "134.3万",
+        "rank": 4,
+        "change": 2
+      },
+      {
+        "id": "0",
+        "title": "多地迎来今冬初雪",
+        "value": "373.0万",
+        "rank": 5,
+        "change": -2
+      },
+      {
+        "id": "5",
+        "title": "跨年倒数两周",
+        "value": "94.0万",
+        "rank": 6,
+        "change": -2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "platform": "reels",
+    "updatedAt": "2026-12-18T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "1",
+        "title": "Christmas market POV",
+        "value": "600万",
+        "rank": 1,
+        "change": 1
+      },
+      {
+        "id": "3",
+        "title": "2026 recap transition",
+        "value": "384万",
+        "rank": 2,
+        "change": -1
+      },
+      {
+        "id": "0",
+        "title": "December photo dump",
+        "value": "845万",
+        "rank": 3,
+        "change": 0
+      },
+      {
+        "id": "5",
+        "title": "Cozy apartment tour",
+        "value": "260万",
+        "rank": 4,
+        "change": 0
+      },
+      {
+        "id": "2",
+        "title": "Slow mornings aesthetic",
+        "value": "456万",
+        "rank": 5,
+        "change": 0
+      },
+      {
+        "id": "4",
+        "title": "Snowy street walks",
+        "value": "334万",
+        "rank": 6,
+        "change": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "platform": "douyin",
+    "updatedAt": "2026-12-17T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "3",
+        "title": "当北方人第一次见到海",
+        "value": "404.4万",
+        "rank": 1,
+        "change": 0
+      },
+      {
+        "id": "1",
+        "title": "在家复刻圣诞热红酒",
+        "value": "596.0万",
+        "rank": 2,
+        "change": 2
+      },
+      {
+        "id": "0",
+        "title": "冬日里的第一场雪",
+        "value": "693.6万",
+        "rank": 3,
+        "change": 3
+      },
+      {
+        "id": "5",
+        "title": "原来羽绒服还可以这样穿",
+        "value": "286.4万",
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "2",
+        "title": "打工人年末精神状态",
+        "value": "501.4万",
+        "rank": 5,
+        "change": -1
+      },
+      {
+        "id": "4",
+        "title": "年末相册里的快乐碎片",
+        "value": "320.3万",
+        "rank": 6,
+        "change": 4
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "platform": "google",
+    "updatedAt": "2026-12-17T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "3",
+        "title": "Best movies of 2026",
+        "value": "15万+",
+        "rank": 1,
+        "change": -2
+      },
+      {
+        "id": "1",
+        "title": "The Geminid meteor shower",
+        "value": "76万+",
+        "rank": 2,
+        "change": 0
+      },
+      {
+        "id": "0",
+        "title": "Winter solstice 2026",
+        "value": "152万+",
+        "rank": 3,
+        "change": 2
+      },
+      {
+        "id": "5",
+        "title": "Hot chocolate recipes",
+        "value": "4万+",
+        "rank": 4,
+        "change": -1
+      },
+      {
+        "id": "2",
+        "title": "Holiday markets near me",
+        "value": "38万+",
+        "rank": 5,
+        "change": 4
+      },
+      {
+        "id": "4",
+        "title": "Winter travel ideas",
+        "value": "8万+",
+        "rank": 6,
+        "change": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "platform": "tiktok",
+    "updatedAt": "2026-12-17T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "3",
+        "title": "#YearInReview",
+        "value": "395万",
+        "rank": 1,
+        "change": 0
+      },
+      {
+        "id": "1",
+        "title": "#DecemberDiaries",
+        "value": "654万",
+        "rank": 2,
+        "change": 2
+      },
+      {
+        "id": "0",
+        "title": "#WinterReset",
+        "value": "973万",
+        "rank": 3,
+        "change": 5
+      },
+      {
+        "id": "5",
+        "title": "#SnowDayVlog",
+        "value": "228万",
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "2",
+        "title": "#CozySeason",
+        "value": "489万",
+        "rank": 5,
+        "change": -1
+      },
+      {
+        "id": "4",
+        "title": "#HolidayBaking",
+        "value": "315万",
+        "rank": 6,
+        "change": 3
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "platform": "xiaohongshu",
+    "updatedAt": "2026-12-17T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "3",
+        "title": "年底断舍离挑战",
+        "value": "73.3万",
+        "rank": 1,
+        "change": -2
+      },
+      {
+        "id": "1",
+        "title": "周末去看一场日落",
+        "value": "116.1万",
+        "rank": 2,
+        "change": 1
+      },
+      {
+        "id": "0",
+        "title": "不费力的冬天通勤穿搭",
+        "value": "141.7万",
+        "rank": 3,
+        "change": 3
+      },
+      {
+        "id": "5",
+        "title": "居家拍出冬日胶片感",
+        "value": "45.8万",
+        "rank": 4,
+        "change": -1
+      },
+      {
+        "id": "2",
+        "title": "下班后的一人食日记",
+        "value": "89.9万",
+        "rank": 5,
+        "change": 0
+      },
+      {
+        "id": "4",
+        "title": "小户型也能拥有节日氛围",
+        "value": "63.9万",
+        "rank": 6,
+        "change": 2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "platform": "weibo",
+    "updatedAt": "2026-12-17T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "3",
+        "title": "年度关键词投票",
+        "value": "151.5万",
+        "rank": 1,
+        "change": 0
+      },
+      {
+        "id": "1",
+        "title": "年末电影片单",
+        "value": "234.5万",
+        "rank": 2,
+        "change": 1
+      },
+      {
+        "id": "0",
+        "title": "多地迎来今冬初雪",
+        "value": "322.2万",
+        "rank": 3,
+        "change": 4
+      },
+      {
+        "id": "5",
+        "title": "跨年倒数两周",
+        "value": "81.2万",
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "2",
+        "title": "这个周末适合去哪里",
+        "value": "192.1万",
+        "rank": 5,
+        "change": -1
+      },
+      {
+        "id": "4",
+        "title": "打卡冬日里的花市",
+        "value": "116.0万",
+        "rank": 6,
+        "change": 2
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "platform": "reels",
+    "updatedAt": "2026-12-17T08:00:00+08:00",
+    "sample": true,
+    "topics": [
+      {
+        "id": "3",
+        "title": "2026 recap transition",
+        "value": "331万",
+        "rank": 1,
+        "change": -1
+      },
+      {
+        "id": "1",
+        "title": "Christmas market POV",
+        "value": "518万",
+        "rank": 2,
+        "change": 0
+      },
+      {
+        "id": "0",
+        "title": "December photo dump",
+        "value": "730万",
+        "rank": 3,
+        "change": 4
+      },
+      {
+        "id": "5",
+        "title": "Cozy apartment tour",
+        "value": "224万",
+        "rank": 4,
+        "change": -2
+      },
+      {
+        "id": "2",
+        "title": "Slow mornings aesthetic",
+        "value": "394万",
+        "rank": 5,
+        "change": 2
+      },
+      {
+        "id": "4",
+        "title": "Snowy street walks",
+        "value": "289万",
+        "rank": 6,
+        "change": 3
+      }
+    ]
+  }
+]

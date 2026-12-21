@@ -1,0 +1,9 @@
+{
+  "name": "热浪 · 网站与 App 设计",
+  "id": "1608753551065831049",
+  "api": "1.0.0",
+  "editorType": ["figma"],
+  "main": "code.js",
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] }
+}

@@ -1,0 +1,62 @@
+@font-face {
+  font-family: "Relang Inter";
+  src: url("assets/fonts/inter-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Relang Noto Sans SC";
+  src: url("assets/fonts/noto-sans-sc-ui.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+.site-shell {
+  --font-chinese: "Relang Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: "Relang Inter", var(--font-chinese);
+}
+
+.site-shell :is(.hero-date, .date-control, .update-status, .topic-value, .side-footer div > span) {
+  font-family: var(--font-chinese);
+}
+
+.site-shell :is(.main-nav, .source-nav) button,
+.site-shell :is(.topic-copy strong, .topic-value) {
+  font-weight: 500;
+}
+
+.site-shell :is(.brand small, .source-nav button.active, .hero-stats strong, .rank, .movement) {
+  font-weight: 600;
+}
+
+.site-shell :is(.main-nav button.active, .side-section > p, .hero-date, .date-control) {
+  font-weight: 700;
+}
+
+.site-shell .date-control { gap: 6px; }
+
+.site-shell :is(.card-header h3, .platform-heading h1):lang(en) {
+  font-weight: 600;
+}
+
+.site-shell .hero {
+  background: linear-gradient(154.3deg, #251644 12.36%, #39236b 53.073%, #5132a2 88.409%);
+}
+
+.site-shell .hero-bars i {
+  position: relative;
+  border: 0;
+}
+
+.site-shell .hero-bars i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #bd9dff9c;
+  border-bottom: 0;
+}
+
+.site-shell .hero-orb { box-shadow: none; }

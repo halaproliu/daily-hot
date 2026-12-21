@@ -1,0 +1,16 @@
+.site-shell .panel-action {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--lavender);
+  color: var(--violet-dark);
+  font-weight: 650;
+}
+
+.site-shell .card-empty {
+  padding: 15px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.site-shell .movement { min-width: 26px; }
