@@ -39,6 +39,26 @@ npm run dev
 
 网站默认访问 `http://localhost:3000`。前端服务端用 `HOTSPOTS_API_URL` 指定 Go 服务地址，默认 `http://127.0.0.1:8080`。如需覆盖，可在 `frontend/.env.development.local` 或 `frontend/.env.production.local` 设置该地址。发布前可用 `npm run build` 和 `npm run start` 验证生产构建。[Next.js 环境变量文档](https://nextjs.org/docs/app/guides/environment-variables)
 
+## GitHub Pages
+
+[网站](https://halaproliu.github.io/daily-hot/) · [Actions 发布记录](https://github.com/halaproliu/daily-hot/actions/workflows/pages.yml) · [Pages 设置](https://github.com/halaproliu/daily-hot/settings/pages)
+
+Pages 入口位于 `frontend/pages-site/`，与动态网站共用 Next.js 布局和榜单组件。仅上传 `frontend/pages-site/out/`，不部署 Go、MySQL 或 Next.js 服务端。原有 `npm run dev` 和 `npm run build` 用法保持不变。
+
+1. 首次发布时，在仓库 **Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**。如果之前的工作流只执行了检查，在 **Actions → Web · GitHub Pages** 手动运行一次。
+2. 合并请求执行单元测试、静态构建和 Chrome 端到端测试。推送网站相关文件到 `master` 或从默认分支手动触发时，验证通过后自动部署。GitHub 返回的站点路径用于生成脚本、CSS 和字体地址。
+3. 默认导出仓库中的三天六平台示例，页面保留「示例数据」标识。若需要每日更新，在 **Settings → Secrets and variables → Actions → Variables** 中设置 `PAGES_API_URL`，值为允许公开的 Go API 的 HTTPS 源地址，例如 `https://api.example.com`。设置后可手动运行一次，以后每天北京时间 08:37 计划刷新。
+
+构建时读取 `/api/snapshots` 和指定日期的快照，发布最近 30 个上榜日。浏览器只读取站点内 JSON，无需访问本机数据库。导出的数据会公开，请勿配置含账号、令牌的 URL。已配置的数据源读取失败时，工作流停止发布，保留上一次成功版本。
+
+本地验收在 `frontend/` 下执行，先用 `npm ci` 安装依赖，再运行以下命令。默认站点前缀为 `/daily-hot`。根路径测试需在构建和测试时都传入空的 `PAGES_BASE_PATH`。使用其他系统时可用本机 Chrome 可执行文件路径替换示例值。
+
+```sh
+npm test
+npm run build:pages
+RELANG_CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" npm run test:pages
+```
+
 ## 运行原生 iOS App
 
 使用 Xcode 15.2 和 iOS 17.2 模拟器，App 最低支持 iOS 16。先按上方步骤启动 Go API，再在项目根目录打开工程并选择 `Relang` scheme。

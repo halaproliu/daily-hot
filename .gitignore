@@ -1,6 +1,7 @@
 .DS_Store
 node_modules/
 .next/
+frontend/pages-site/out/
 playwright-report/
 test-results/
 .env

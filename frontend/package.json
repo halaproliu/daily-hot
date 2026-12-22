@@ -6,8 +6,10 @@
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build --webpack",
+    "build:pages": "next build pages-site --webpack && node pages-site/export.mjs",
     "start": "next start",
-    "test": "node --test tests/board.test.js",
+    "test": "node --test tests/*.test.js",
+    "test:pages": "playwright test --config=pages-site/playwright.config.js",
     "test:e2e": "playwright test"
   },
   "dependencies": {

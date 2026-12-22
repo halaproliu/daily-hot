@@ -35,3 +35,7 @@ App 可离线阅读上次加载的「今日」榜单，回到前台和持续使�
 [提案](changes/ios-history-search/proposal.md) · [设计](changes/ios-history-search/design.md) · [需求](changes/ios-history-search/specs/ios-hotspots/spec.md) · [任务清单](changes/ios-history-search/tasks.md)
 
 历史搜索支持按日期分组、翻页、部分失败重试、查看话题和跳转当天榜单。已通过单元测试、本地 Go/MySQL 读取和模拟器交互验收。
+
+## GitHub Pages 网站
+
+[提案](changes/github-pages/proposal.md) · [设计](changes/github-pages/design.md) · [需求](changes/github-pages/specs/web-pages/spec.md) · [任务清单](changes/github-pages/tasks.md)

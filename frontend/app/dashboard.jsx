@@ -8,10 +8,10 @@ import { dateText, entriesFor, entryKey, findEntries, timeText, toggleFavorite }
 const storageKey = "relang-hotspot-favorites";
 const blankBoard = { date: "", dates: [], platforms: [], snapshots: [] };
 
-export function Dashboard({ initialBoard, initialError, initialView, initialSource, currentDate }) {
+export function Dashboard({ initialBoard, initialError, initialView, initialSource, currentDate, snapshotPath, initialDate }) {
   const [board, setBoard] = useState(initialBoard || blankBoard);
   const [error, setError] = useState(initialError);
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(Boolean(snapshotPath));
   const [view, setView] = useState(initialView);
   const [sourceID, setSource] = useState(initialSource);
   const [query, setQuery] = useState("");
@@ -25,6 +25,7 @@ export function Dashboard({ initialBoard, initialError, initialView, initialSour
       const stored = JSON.parse(localStorage.getItem(storageKey) || "[]");
       if (Array.isArray(stored)) setFavorites(stored);
     } catch {}
+    if (snapshotPath) refresh(initialDate);
     return () => pending.current?.abort();
   }, []);
 
@@ -56,7 +57,9 @@ export function Dashboard({ initialBoard, initialError, initialView, initialSour
     setError("");
     try {
       const params = date ? "?" + new URLSearchParams({ date }) : "";
-      const response = await fetch("/api/snapshots" + params, { cache: "no-store", signal: request.signal });
+      const path = snapshotPath ? snapshotPath(date) : "/api/snapshots" + params;
+      if (!path) throw new Error("该日期没有榜单。");
+      const response = await fetch(path, { cache: "no-store", signal: request.signal });
       if (!response.ok) throw new Error(response.status === 404 ? "该日期没有榜单。" : "暂时无法加载榜单。");
       const result = await response.json();
       if (!request.signal.aborted) setBoard(result);
@@ -99,12 +102,12 @@ export function Dashboard({ initialBoard, initialError, initialView, initialSour
         <Empty title={savedPage ? "还没有收藏" : "没有匹配的话题"} glyph={savedPage ? "save" : "search"}
           message={savedPage ? "打开任一话题即可收藏。" : "试试其他关键词。"} />}
     </>;
-  } else if (view === "history") {
-    main = <History dates={board.dates} selectDate={selectDate} />;
   } else if (loading) {
     main = <Empty title="正在加载榜单…" glyph="clock" />;
   } else if (error) {
     main = <Empty title={error} action={() => refresh()} />;
+  } else if (view === "history") {
+    main = <History dates={board.dates} selectDate={selectDate} />;
   } else if (!board.date) {
     main = <Empty title="暂无榜单数据" message="采集完成后，热点将在这里显示。" glyph="clock" />;
   } else if (source) {
