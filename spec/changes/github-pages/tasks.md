@@ -5,10 +5,12 @@
 ## 2. GitHub Actions
 
 - [x] 2.1 添加 PR 检查、默认分支发布和定时更新。验证工作流配置及本地构建、单元与浏览器测试命令。
-- [ ] 2.2 在 GitHub 验证 Pages 发布源、工作流部署结果及线上 URL。
+- [x] 2.2 在 GitHub 验证 Pages 发布源、工作流部署结果及线上 URL。
 
 ## 验证记录
 
 - 使用 Node.js 24、Next.js 16.5.3 和仓库锁文件通过 7 项单元测试，覆盖示例标识、公开字段、日期范围和接口失败保护。
 - 项目路径 `/daily-hot/` 和根路径 `/` 各通过 2 项 Chrome 端到端测试，覆盖资源路径、榜单交互、收藏重载、移动端、深链接与错误重试。根路径使用独立目录和全新 `npm ci` 安装。
-- 工作流通过 actionlint 1.7.12 检查；PR 与发布任务分别控制权限，仅发布静态构建产物。
+- 工作流通过 actionlint 1.7.12 检查。PR 与发布任务分别控制权限，仅发布静态构建产物。
+- 已将仓库 Pages 发布源设为 GitHub Actions。[第 2 次运行](https://github.com/halaproliu/daily-hot/actions/runs/50944284429)在 `master` 的 `34df14c` 上完成单元测试、Chrome 测试、产物上传和部署。
+- 未登录访问[线上首页](https://halaproliu.github.io/daily-hot/)，HTML、脚本、样式、字体与榜单 JSON 均返回 HTTP 200。浏览器验证六平台展示、搜索、详情、切换历史日期和返回首页。首次发布内容为 2026-12-17 至 2026-12-19 的三天示例，每天 36 条。
